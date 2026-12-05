@@ -13,9 +13,13 @@
 
 ---
 
-Programo desde os 14 anos e publico o que construo. Quatro produtos estão no ar com URL pública: um monitor de licitações, um marketplace regional, uma loja de iPhones e um jogo. Fora deles, mantenho o backend de assinaturas que cobra pelo produto de vendas no WhatsApp.
+Programo desde os 14 anos. O que está no GitHub foi publicado, não é exercício de aula.
 
 Curso o Técnico em Informática no IFC Campus Ibirama e desenvolvo lá um projeto de pesquisa com bolsa (PVI2822-2025).
+
+O [Licit AI](https://licitai.vercel.app) lê o PNCP e mostra só os editais que servem pra cada cliente. O [Acha Região](https://acha-regiao-qp7x.vercel.app) é o marketplace do comércio do Alto Vale, e funciona offline no celular. O [Cat Legion](https://viniciusodorizzihoppe.github.io/Cat-Legion-App/) é um idle RPG de gato em canvas, sem engine, que salva progresso no navegador. A [Odorizzi Store](https://viniciusodorizzihoppe.github.io/odorizzi-store/) vende iPhone usado com procedência. E o [ZapVendas](https://github.com/ViniciusOdorizziHoppe/zap-ai-backend) cobra assinatura no Stripe pra liberar o produto de vendas no WhatsApp.
+
+Todos abrem no navegador agora, menos o ZapVendas, que roda só no servidor.
 
 Prefiro entregar cedo e corrigir com feedback real a planejar por meses.
 
