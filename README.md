@@ -21,7 +21,7 @@ O [Licit AI](https://licitai.vercel.app) lê o PNCP e mostra só os editais que 
 
 Todos abrem no navegador agora, menos o ZapVendas, que roda só no servidor.
 
-Prefiro entregar cedo e corrigir com feedback real a planejar por meses.
+Escrevo pensando em quem vai ler o código depois de mim. Se precisa de comentário pra entender, o nome está errado.
 
 ## Stack
 
