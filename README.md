@@ -1,7 +1,7 @@
 <h1 align="center">Vinícius Odorizzi Hoppe</h1>
 
 <p align="center">
-  Desenvolvedor full-stack &middot; Presidente Getúlio, SC
+ Engenheiro de Software &middot; Presidente Getúlio, SC
 </p>
 
 <p align="center">
